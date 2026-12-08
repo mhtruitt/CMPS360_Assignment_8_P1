@@ -1,0 +1,9 @@
+1. Installing Python and configuring Visual Studio Code. I installed Python on Windows from python.org and added the Python extension to Visual Studio Code. Installing, coding with, and running Python was relatively straightforward. Running python --version in the terminal confirmed the install, and I could run my program with the play button or by typing python cafe_order.py.
+
+2. How Python differs. Compared with the other languages we have used in this course, Python needs far less ceremony. There are no curly braces or semicolons because indentation defines each block. I never declare a type, so writing subtotal = 0.0 simply creates a float. There is also no separate compile step; I run the file directly and see the result right away.
+
+3. Input and output. I learned that input() always returns a string, so numbers must be converted with int() or float(). If the user types something else, Python raises a ValueError, which I handled with try and except so the program keeps asking instead of crashing. For output, f-strings with format specifiers such as :>9.2f and :<16 let me line up a receipt with exactly two decimal places.
+
+4. Challenges. The hardest part was making the program handle bad input. I solved it by wrapping each question in a while True loop that repeats until the answer is valid. I also had to be careful with indentation, and I had to decide the order of the math so the discount is applied before tax and tip.
+
+5. Likes and dislikes. I like how readable Python is and how quickly I can test an idea. The code reads almost like plain English. I dislike that mistakes such as a misspelled variable only appear when that line actually runs, and that a single wrong indent can change what a program does.
